@@ -14,7 +14,7 @@ As a Software Engineer specializing in **Embedded Systems**, and **Applied AI**,
   <img src="https://komarev.com/ghpvc/?username=LahyUS&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" /> 
 </p>
 
-- 🔭 I’m currently working on **High-Performance IP Camera Systems**.
+- 🔭 I’m currently working on **Edge Video Analytics**, **Wearable Firmware (Zephyr)** and **High-Performance IP Camera Systems**.
 - 🌱 I’m currently exploring **Applied AI in Embedded Systems** and **Full-Stack Development**.
 - 💬 Ask me about **Embedded C, IoT Protocols, and Multimedia Pipelines**.
 
@@ -25,6 +25,35 @@ As a Software Engineer specializing in **Embedded Systems**, and **Applied AI**,
 | Core Languages | Embedded & System | DevOps & Tools | Protocols | AI & Data |
 | :--- | :--- | :--- | :--- | :--- |
 | ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white) <br> ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) <br> ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) | ![ARM Linux](https://img.shields.io/badge/ARM_Linux-FCC624?style=flat&logo=linux&logoColor=black) <br> ![Buildroot](https://img.shields.io/badge/Buildroot-292D3E?style=flat&logo=buildroot&logoColor=white) <br> ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat&logo=ffmpeg&logoColor=white) | ![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat&logo=cmake&logoColor=white) <br> ![Make](https://img.shields.io/badge/GNU_Make-A42E2B?style=flat&logo=gnu&logoColor=white) <br> ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white) | ![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat&logo=webrtc&logoColor=white) <br> ![MQTT](https://img.shields.io/badge/MQTT-3C5280?style=flat&logo=mqtt&logoColor=white) <br> ![ONVIF](https://img.shields.io/badge/ONVIF-4B4B4B?style=flat&logo=camera&logoColor=white) <br> ![SSL](https://img.shields.io/badge/OpenSSL-721412?style=flat&logo=openssl&logoColor=white) | ![HuggingFace](https://img.shields.io/badge/-HuggingFace-FDEE21?style=flat&logo=HuggingFace&logoColor=black) <br> ![Computer Vision](https://img.shields.io/badge/Computer_Vision-5C5C5C?style=flat&logo=opencv&logoColor=white) <br> ![PaddleOCR](https://img.shields.io/badge/PaddleOCR-000000?style=flat&logo=paddlepaddle&logoColor=white) |
+
+---
+
+### 🆕 Latest Work · 2026
+
+#### 👁️ Edge Video Analytics Platform
+> ![Status](https://img.shields.io/badge/Status-Active_Development-success) ![Solo](https://img.shields.io/badge/Solo_Developer-red)
+>
+> 🛠️ **Stack**: ![C++17](https://img.shields.io/badge/-C++17-00599C?logo=c%2B%2B&logoColor=white) ![NPU](https://img.shields.io/badge/-RKNN_NPU-gray) ![ONNX](https://img.shields.io/badge/-ONNX_Runtime-005CED?logo=onnx&logoColor=white) ![SQLite](https://img.shields.io/badge/-SQLite-003B57?logo=sqlite&logoColor=white) ![CMake](https://img.shields.io/badge/-CMake-064F8C?logo=cmake&logoColor=white)
+>
+> 📝 **Description**: Plugin-based detection, tracking and attribute pipeline, portable across three hardware tiers, from an NPU SoC down to a 64 MB camera SoC. It has a zero-copy decode → NPU path, dual-core NPU concurrency, licence-clean commercial model profiles, a live web dashboard and a searchable sightings store.
+
+---
+
+#### ⌚ Wearable LED & BLE Control Stack
+> ![Status](https://img.shields.io/badge/Status-Active_Development-success)
+>
+> 🛠️ **Stack**: ![C](https://img.shields.io/badge/-C-00599C?logo=c&logoColor=white) ![Zephyr](https://img.shields.io/badge/-Zephyr_RTOS-7929D2?logo=zephyrproject&logoColor=white) ![BLE](https://img.shields.io/badge/-BLE-0082FC?logo=bluetooth&logoColor=white) ![MicroPython](https://img.shields.io/badge/-MicroPython-2B2728?logo=micropython&logoColor=white)
+>
+> 📝 **Description**: End-to-end strap LED control for a smartwatch: SPI LED driver, a HAL with a keyframe effect engine and a shell, a BLE message path from the phone, and UI scene integration. The effect engine is host-testable, and the API docs are bilingual.
+
+---
+
+#### 🔐 Embedded Web Server & Auth Hardening
+> ![Status](https://img.shields.io/badge/Status-Delivered-success)
+>
+> 🛠️ **Stack**: ![C](https://img.shields.io/badge/-C-00599C?logo=c&logoColor=white) ![CivetWeb](https://img.shields.io/badge/-CivetWeb-gray) ![TLS](https://img.shields.io/badge/-TLS-721412?logo=openssl&logoColor=white) ![SQLite](https://img.shields.io/badge/-SQLite-003B57?logo=sqlite&logoColor=white)
+>
+> 📝 **Description**: Migrated an IP camera's web stack to CivetWeb, with TLS and unified CGI authentication. Added Digest + session auth with nonce-replay protection, brute-force lockout and an audit log. Root-caused field lockouts under NVR load and eliminated flash wear on NOR storage.
 
 ---
 
