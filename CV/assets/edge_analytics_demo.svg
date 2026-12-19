@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="'Space Mono', ui-monospace, monospace">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d0d1f"/>
+      <stop offset="1" stop-color="#05050a"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14142a"/>
+      <stop offset="1" stop-color="#0a0a14"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#000" opacity="0.25"/>
+    </pattern>
+  </defs>
+
+  <!-- scene -->
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <polygon points="0,170 640,150 640,360 0,360" fill="url(#road)"/>
+  <!-- buildings -->
+  <g fill="#11112a" stroke="#1f1f45" stroke-width="1">
+    <rect x="20" y="70" width="70" height="100"/>
+    <rect x="100" y="40" width="55" height="128"/>
+    <rect x="470" y="55" width="60" height="100"/>
+    <rect x="540" y="85" width="80" height="68"/>
+  </g>
+  <g fill="#2a2a5a">
+    <rect x="32" y="84" width="8" height="8"/><rect x="52" y="84" width="8" height="8"/><rect x="32" y="104" width="8" height="8"/>
+    <rect x="112" y="56" width="8" height="8"/><rect x="132" y="76" width="8" height="8"/><rect x="484" y="70" width="8" height="8"/>
+    <rect x="504" y="90" width="8" height="8"/><rect x="556" y="100" width="8" height="8"/>
+  </g>
+  <!-- lane markings -->
+  <g stroke="#2a2a55" stroke-width="3" stroke-dasharray="22 18">
+    <line x1="0" y1="262" x2="640" y2="236"/>
+  </g>
+
+  <!-- virtual line-crossing rule -->
+  <line x1="40" y1="318" x2="600" y2="292" stroke="#ff00ff" stroke-width="2" stroke-dasharray="8 6" filter="url(#glow)"/>
+  <text x="470" y="320" fill="#ff00ff" font-size="11">LINE CROSS · rule</text>
+
+  <!-- car 1 -->
+  <rect x="96" y="208" width="150" height="62" rx="12" fill="#1c1c3a"/>
+  <rect x="122" y="192" width="92" height="30" rx="8" fill="#232348"/>
+  <circle cx="128" cy="272" r="12" fill="#09090f"/><circle cx="216" cy="272" r="12" fill="#09090f"/>
+  <rect x="150" y="248" width="44" height="14" fill="#d8d8e8"/>
+  <!-- car 2 -->
+  <rect x="388" y="190" width="120" height="50" rx="10" fill="#1a1a36"/>
+  <rect x="408" y="177" width="76" height="24" rx="7" fill="#222246"/>
+  <circle cx="412" cy="242" r="10" fill="#09090f"/><circle cx="484" cy="242" r="10" fill="#09090f"/>
+  <!-- people -->
+  <g fill="#262650">
+    <circle cx="300" cy="170" r="9"/><rect x="291" y="180" width="18" height="38" rx="6"/>
+    <rect x="292" y="216" width="7" height="26"/><rect x="302" y="216" width="7" height="26"/>
+    <circle cx="560" cy="178" r="8"/><rect x="552" y="187" width="16" height="34" rx="5"/>
+    <rect x="553" y="219" width="6" height="22"/><rect x="561" y="219" width="6" height="22"/>
+  </g>
+
+  <!-- detections -->
+  <g fill="none" stroke-width="2" filter="url(#glow)">
+    <rect x="90" y="186" width="162" height="98" stroke="#00ffff"/>
+    <rect x="382" y="170" width="132" height="84" stroke="#00ffff"/>
+    <rect x="284" y="156" width="32" height="90" stroke="#39ff14"/>
+    <rect x="546" y="165" width="28" height="80" stroke="#39ff14"/>
+    <rect x="146" y="244" width="52" height="22" stroke="#ffff00"/>
+  </g>
+  <g font-size="11" font-weight="700">
+    <rect x="90" y="170" width="112" height="16" fill="#00ffff"/>
+    <text x="95" y="182" fill="#0a0a0f">CAR #12 · 0.94</text>
+    <rect x="382" y="154" width="112" height="16" fill="#00ffff"/>
+    <text x="387" y="166" fill="#0a0a0f">CAR #15 · 0.91</text>
+    <rect x="284" y="140" width="96" height="16" fill="#39ff14"/>
+    <text x="289" y="152" fill="#0a0a0f">PERSON #7</text>
+    <rect x="530" y="149" width="96" height="16" fill="#39ff14"/>
+    <text x="535" y="161" fill="#0a0a0f">PERSON #9</text>
+  </g>
+  <!-- plate read-out (masked: illustration only) -->
+  <rect x="200" y="290" width="170" height="40" fill="#0a0a0f" stroke="#ffff00" stroke-width="1"/>
+  <text x="208" y="306" fill="#ffff00" font-size="10">PLATE · 2-LINE</text>
+  <text x="208" y="323" fill="#ffffff" font-size="13" font-weight="700">00A-000.00 ✓</text>
+
+  <!-- HUD -->
+  <rect x="12" y="12" width="252" height="46" fill="#0a0a0f" fill-opacity="0.85" stroke="#00ffff" stroke-opacity="0.5"/>
+  <circle cx="26" cy="26" r="4" fill="#ff0040"/>
+  <text x="36" y="30" fill="#ffffff" font-size="11">LIVE · RK3576 · NPU×2</text>
+  <text x="22" y="50" fill="#8b8b9a" font-size="11">720p · INT8 · ByteTrack</text>
+  <rect x="456" y="12" width="172" height="46" fill="#0a0a0f" fill-opacity="0.85" stroke="#39ff14" stroke-opacity="0.6"/>
+  <text x="468" y="44" fill="#39ff14" font-size="24" font-weight="700" filter="url(#glow)">47.6 FPS</text>
+
+  <rect width="640" height="360" fill="url(#scan)"/>
+  <text x="628" y="352" fill="#5a5a6a" font-size="10" text-anchor="end">ILLUSTRATION · NOT REAL FOOTAGE</text>
+</svg>
