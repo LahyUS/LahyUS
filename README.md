@@ -1,7 +1,7 @@
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=La%20Nhat%20Hy&fontSize=80&animation=fadeIn&fontAlignY=35&desc=Embedded%20%7C%20AI%20%7C%20Multimedia&descAlignY=55&descSize=25)
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=25&pause=1000&color=2E91E0&center=true&vCenter=true&width=600&lines=Making+tiny+chips+do+big+things.;From+registers+to+neural+nets.;If+it+boots%2C+I+can+debug+it.;printf()+is+still+my+favorite+debugger." alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=25&pause=1000&color=2E91E0&center=true&vCenter=true&width=600&lines=Making+tiny+chips+do+big+things.;From+registers+to+neural+nets.;Real+hardware.+Real+bugs.+Real+numbers.;printf()+is+still+my+favorite+debugger." alt="Typing SVG" /></a>
 </p>
 
 ---
